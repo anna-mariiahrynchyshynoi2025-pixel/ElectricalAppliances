@@ -1,0 +1,2 @@
+AIR_CONDITIONER;LG;LG;120;220;200;false
+MICROWAVE;Samsung;Samsung;220;220;20;false
